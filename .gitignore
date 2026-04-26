@@ -1,0 +1,29 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Root node files (not needed)
+package-lock.json
+
+# Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# Model files (not for participants)
+backend/models/
+
+# Dataset files at root level (use backend/dataset instead)
+
+
+# Bug-revealing files (not for participants)
+resources/
+backend/src/main/java/com/honestml/platform/validation/
